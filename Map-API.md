@@ -51,6 +51,10 @@ Use `getView({ kind: 'world' }).transfers` and `map.followTransfer(id)` to enter
 
 The `directed-layer-transfers.v1` capability in [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) omits `reverseId` for one-way story transfers. Read the current view’s transfers to locate an onward exit. [API guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md) · [Atlas coverage](Atlas-Coverage)
 
+## Map language
+
+Deployments advertising `map-locales.v1` accept `locale: 'zh'`, `'en'`, or `'ja'` at `mountAtlas()` and support `setLocale()`, `getLocale()`, and `localechange`. The SDK and controlled iframe preserve the current view and camera during a switch. Set a global default, a `viewLocales` entry such as `scene/hoenn-route-124-seabed`, and a `layerLocales` entry such as `route:surf`. Layer options take precedence. [Implementation and examples](https://github.com/GarfieldZHU/Pokeco/pull/51)
+
 ## 中文
 
 从当前部署的 `api/v1/manifest.json` 读取 `assetBase`、ESM 入口和 `capabilities`。导入模块与创建客户端时使用同一份清单。上表列出八张版本地图及局部详图示例。用 `listViews({ regionId })` 确认部署实际发布的视图。
@@ -67,3 +71,7 @@ API 1.4 的 `world-ocean.v1` 支持世界视图里的 `terrain:ocean`。海洋�
 通过 `getView({ kind: 'world' }).transfers` 发现入口，用 `map.followTransfer(id)` 进入。注册图层的相机、要素、空间查询和覆盖层使用共用世界坐标，独立场景用自己的格坐标。`goBack()` 恢复上一视图与相机。
 
 [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) 的 `directed-layer-transfers.v1` 支持省略单向剧情转接的 `reverseId`。后续出口应从当前视图的转接列表读取。[API 指南](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/api.md) · [地图覆盖](Atlas-Coverage#中文)
+
+### 地图语言
+
+带 `map-locales.v1` 能力的部署支持 `mountAtlas()` 的 `locale: 'zh'`、`'en'`、`'ja'`，也可通过 SDK 或受控 iframe 调用 `setLocale()`、`getLocale()` 或监听 `localechange`。切换时保留视图与相机。`viewLocales` 可指定 `scene/hoenn-route-124-seabed` 等视图，`layerLocales` 可指定 `route:surf` 等图层。图层语言优先。[实现与示例](https://github.com/GarfieldZHU/Pokeco/pull/51)

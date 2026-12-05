@@ -4,11 +4,13 @@ English | [中文](#中文) · [Wiki home](Home)
 
 ## Live release
 
-The GitHub Pages demo serves commit `b8246b0a973a6a7ecfd101dbe930a030b9e07faa` from merged PR #47. Desktop and 360 px touch-mode checks covered zoom and legends in all nine surface regions, the Hoenn layer switch, and the Pokédex profile, distribution and moves flow. [Demo](https://garfieldzhu.github.io/Pokeco/) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and deployment](https://github.com/GarfieldZHU/Pokeco/actions/runs/47526783955)
+The GitHub Pages demo serves `12e2580a249cb0d628df2b8c629bb002fff34627` after PRs #48 and #49. On a desktop and a 360 px touch viewport, all nine regions shared the same world-map town marker thresholds. The overview and close zoom hide the markers. [Demo](https://garfieldzhu.github.io/Pokeco/#map) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and deployment](https://github.com/GarfieldZHU/Pokeco/actions/runs/47542455011)
 
-[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) contains the distribution-map focus update. Its [CI run](https://github.com/GarfieldZHU/Pokeco/actions/runs/47527480086) passed. Changes reach the public demo after a successful default-branch deployment.
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) contains the published distribution-map focus update.
 
 [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) adds 28 original scenes, including the six Platinum Underground entry sectors, version-specific Reverse Alola, and detached maps for Orre, Hisui, Kitakami, the Terarium and Legends: Z-A Lumiose. It also reports all 53 encounter-version IDs and raises mapped encounter locations to 439. Desktop and 360 px verification passed on the candidate. [PR CI](https://github.com/GarfieldZHU/Pokeco/actions/runs/47528771647)
+
+[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) introduces three map languages and SDK locale options. Release availability is indicated by the `map-locales.v1` capability. [Map language API](Map-API#map-language) · [Encounter localization gaps](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
 ## Coverage references
 
@@ -23,11 +25,13 @@ The GitHub Pages demo serves commit `b8246b0a973a6a7ecfd101dbe930a030b9e07faa` f
 
 ### 线上发布
 
-线上 Demo 使用 PR #47 合并后的提交 `b8246b0a973a6a7ecfd101dbe930a030b9e07faa`。已在桌面和 360 px 触屏模式检查九区缩放与图例、丰缘图层切换，以及图鉴资料、分布与招式流程。[Demo](https://garfieldzhu.github.io/Pokeco/) · [发布记录](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与部署](https://github.com/GarfieldZHU/Pokeco/actions/runs/47526783955)
+线上 Demo 使用 PR #48 和 #49 合并后的提交 `12e2580a249cb0d628df2b8c629bb002fff34627`。在桌面和 360 px 触屏视口验证，九区城镇圆点共享同一组缩放阈值，总览和近景均隐藏。[Demo](https://garfieldzhu.github.io/Pokeco/#map) · [发布记录](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与部署](https://github.com/GarfieldZHU/Pokeco/actions/runs/47542455011)
 
-[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 的分布图聚焦改动已通过 [CI](https://github.com/GarfieldZHU/Pokeco/actions/runs/47527480086)。公开 Demo 在默认分支部署成功后更新。
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 的分布图聚焦改动已发布。
 
 [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) 新增 28 张原创场景，包括白金六个地下入口区、分版本的反转世界，以及欧雷、洗翠、北上乡、生态巨蛋和《传说 Z-A》密阿雷独立地图。报告覆盖 53 个版本 ID，已定位的遭遇地点增至 439 处。候选已通过桌面与 360 px 浏览器验收。[PR CI](https://github.com/GarfieldZHU/Pokeco/actions/runs/47528771647)
+
+[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) 新增三种地图语言和 SDK 语言配置。可通过发布清单的 `map-locales.v1` 能力判断当前部署是否支持。[地图语言 API](Map-API#地图语言) · [生态数据翻译进度](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
 ### 覆盖资料
 
