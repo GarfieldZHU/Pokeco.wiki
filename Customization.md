@@ -30,10 +30,14 @@ map.setOverlay({
 });
 ```
 
-[Full customization guide](https://github.com/GarfieldZHU/Pokeco/blob/1703d50e2263baca7fe0dbb6a7f73e8a5c6af42d/docs/customization.md) · [API reference](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md)
+[Full customization guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/customization.md) · [API reference](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API)
+
+The world ocean has its own texture layer. Check for `world-ocean.v1` before using `terrain:ocean`. [Ocean layer example](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API#world-ocean-textures)
 
 ## 中文
 
 用 `setView()` 切换视图，`focusFeature()` 聚焦地点，`setOverlay()` 添加点、线和区域。覆盖层坐标使用目标视图的坐标系。通过事件将选择、激活与相机变化同步到宿主界面。图层、空间查询及 iframe 控制需要对应的发布能力。
 
-[完整自定义指南](https://github.com/GarfieldZHU/Pokeco/blob/1703d50e2263baca7fe0dbb6a7f73e8a5c6af42d/zh_CN/docs/customization.md)包含样式取值、坐标转换、覆盖层更新、空间查询和可控 iframe 示例。
+[完整自定义指南](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/customization.md)包含样式取值、坐标转换、覆盖层更新、空间查询和可控 iframe 示例。
+
+世界视图的 `terrain:ocean` 可独立开关。先检查 `world-ocean.v1` 能力。[海洋图层示例](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API#world-ocean-textures)

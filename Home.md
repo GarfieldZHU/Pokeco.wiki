@@ -11,7 +11,7 @@ Pokéco is a fan-made Pokémon atlas and Pokédex. Embed the interactive atlas, 
 | [Pokédex guide](https://github.com/GarfieldZHU/Pokeco/wiki/Pokedex) | Species profiles, evolution families, and moves by game |
 | [Integration](https://github.com/GarfieldZHU/Pokeco/wiki/Integration) | Plain iframe, Web SDK, headless search, and standalone Wasm |
 | [Customization](https://github.com/GarfieldZHU/Pokeco/wiki/Customization) | Selected places, camera, points, lines, zones, events, layers, and a controlled iframe |
-| [API reference](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md) | Signatures, events, capability flags, errors, and the Wasm ABI |
+| [API reference](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API) | Edition views, spatial queries, terrain layers, and the Wasm ABI |
 
 **[Open the atlas](https://garfieldzhu.github.io/Pokeco/#map)** · **[Browse the Pokédex](https://garfieldzhu.github.io/Pokeco/#pokedex)** · [Try the embedded-map example](https://garfieldzhu.github.io/Pokeco/atlas-example.html) · [View the repository](https://github.com/GarfieldZHU/Pokeco)
 
@@ -24,4 +24,4 @@ Pokéco 是宝可梦同人地图与图鉴。可以嵌入互动地图、在 Web �
 - [图鉴指南](https://github.com/GarfieldZHU/Pokeco/wiki/Pokedex#中文)介绍物种档案、分支进化和按版本查招式。
 - [接入指南](https://github.com/GarfieldZHU/Pokeco/wiki/Integration#中文)介绍 iframe、Web SDK、无界面查询及独立 Wasm。
 - [自定义指南](https://github.com/GarfieldZHU/Pokeco/wiki/Customization#中文)介绍相机、覆盖层、事件、图层和 iframe 消息桥。
-- [API 参考](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/api.md)记录接口、事件、能力、错误与 Wasm ABI。
+- [API 参考](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API#中文)介绍版本视图、空间查询、地形图层与 Wasm ABI。
