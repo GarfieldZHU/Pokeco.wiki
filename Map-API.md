@@ -2,7 +2,7 @@
 
 [Home](https://github.com/GarfieldZHU/Pokeco/wiki) · English | [中文](#中文) · [Integration](https://github.com/GarfieldZHU/Pokeco/wiki/Integration)
 
-Read `api/v1/manifest.json`, resolve its `assetBase` against the manifest URL, and import the ESM entry from that directory. Pass the same manifest to `createAtlasClient()`. Use the deployment's `capabilities` to see which interfaces are available. The documentation below includes API 1.4.
+Read `api/v1/manifest.json`, resolve its `assetBase` against the manifest URL, and import the ESM entry from that directory. Pass the same manifest to `createAtlasClient()`. Use the deployment's `capabilities` to see which interfaces are available. The live demo exposes the registered layer and route-planning capabilities.
 
 ## Discover and open a view
 
@@ -45,6 +45,12 @@ if (manifest.capabilities.includes('world-ocean.v1')) {
 
 The layer changes decorative depths and swell marks independently of the land and regional textures. A controlled iframe can use `frame.request('setLayerVisibility', 'terrain:ocean', false)` in the world view. The renderer bootstrap capability groups startup data and leaves catalog queries available independently. Geometry remains on Wasm ABI 1.
 
+## Registered and independent layers
+
+Use `getView({ kind: 'world' }).transfers` and `map.followTransfer(id)` to enter published layers. When `coordinates.kind === 'world'`, features, the camera, spatial queries and overlays use the shared grid. A scene without registered coordinates uses its own cells. `goBack()` restores the preceding view and camera.
+
+The `directed-layer-transfers.v1` capability in [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) omits `reverseId` for one-way story transfers. Read the current view’s transfers to locate an onward exit. [API guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md) · [Atlas coverage](Atlas-Coverage)
+
 ## 中文
 
 从当前部署的 `api/v1/manifest.json` 读取 `assetBase`、ESM 入口和 `capabilities`。导入模块与创建客户端时使用同一份清单。上表列出八张版本地图及局部详图示例。用 `listViews({ regionId })` 确认部署实际发布的视图。
@@ -54,3 +60,10 @@ The layer changes decorative depths and swell marks independently of the land an
 API 1.4 的 `world-ocean.v1` 支持世界视图里的 `terrain:ocean`。海洋纹理开关独立于地区地形纹理。受控 iframe 可以用同名命令切换图层。启动数据合并读取，地点目录按需加载，Wasm 几何仍使用 ABI 1。
 
 [API reference on the default branch](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md) · [默认分支 API 参考](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/api.md)
+
+
+### 注册图层与独立坐标
+
+通过 `getView({ kind: 'world' }).transfers` 发现入口，用 `map.followTransfer(id)` 进入。注册图层的相机、要素、空间查询和覆盖层使用共用世界坐标，独立场景用自己的格坐标。`goBack()` 恢复上一视图与相机。
+
+[PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) 的 `directed-layer-transfers.v1` 支持省略单向剧情转接的 `reverseId`。后续出口应从当前视图的转接列表读取。[API 指南](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/api.md) · [地图覆盖](Atlas-Coverage#中文)

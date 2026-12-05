@@ -8,7 +8,7 @@ Search by national number or Pokémon name. Narrow the list by generation or typ
 
 ## Species profiles
 
-The redesigned profiles are in [PR #38](https://github.com/GarfieldZHU/Pokeco/pull/38). They will be available on GitHub Pages after the PR is merged and the deployment passes.
+The live Pokédex organizes each species into **Profile**, **Distribution**, and **Moves**. Use the variety picker to compare forms with different stats, abilities, or moves.
 
 | Section | What to look for |
 | --- | --- |
@@ -17,9 +17,17 @@ The redesigned profiles are in [PR #38](https://github.com/GarfieldZHU/Pokeco/pu
 | Evolution | A branching family tree. Select any member to open its profile. |
 | Moves | Change the edition or learning method to see what the selected variety learns. Each move links to its source record. |
 
-After deployment, try [Eevee #0133](https://garfieldzhu.github.io/Pokeco/#pokedex/133) for a branching family or [Meowth #0052](https://garfieldzhu.github.io/Pokeco/#pokedex/52) to compare regional varieties.
+Try [Eevee #0133](https://garfieldzhu.github.io/Pokeco/#pokedex/133) for a branching family or [Meowth #0052](https://garfieldzhu.github.io/Pokeco/#pokedex/52) to compare regional varieties.
 
 Move availability follows the selected edition’s records. Power, accuracy, and PP use the values in the shared snapshot. Artwork and sprites are linked from [PokéAPI Sprites](https://github.com/PokeAPI/sprites).
+
+## Distribution and encounter records
+
+Open **Distribution** to filter by game, region, method, and condition. Select a mapped location to focus the map. **View on the world map** keeps your species and game filters, and the encounter record links back to that species. Hoenn Routes 124 and 126 have separate mapped underwater areas.
+
+The published PokéAPI snapshot contains 117,585 source encounter rows for 847 species across 627 recorded locations. A version with missing snapshot rows shows a coverage gap. Scarlet / Violet, The Teal Mask and The Indigo Disk still need an encounter source. [Source and coverage guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/pokedex-ecology.md)
+
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) tracks the next distribution update, with staggered ripples, route framing, and mapped-subarea symbols. See the [release status](Atlas-Coverage).
 
 ## 中文
 
@@ -29,7 +37,7 @@ Move availability follows the selected edition’s records. Power, accuracy, and
 
 可按全国图鉴编号或名称搜索，再按世代、属性筛选。选中物种后，在详情里切换品种，例如喵喵的地区形态。
 
-新版详情已在 [PR #38](https://github.com/GarfieldZHU/Pokeco/pull/38) 提交，合并并通过部署后会在 GitHub Pages 上线。
+线上图鉴按「资料」「分布」「招式」组织内容。通过品种选择器可以对比不同形态的数据。
 
 | 区域 | 可以查看 |
 | --- | --- |
@@ -38,6 +46,15 @@ Move availability follows the selected edition’s records. Power, accuracy, and
 | 进化链 | 分支进化树。点击任一成员即可打开对应图鉴。 |
 | 招式 | 按版本和学习方式筛选当前品种的可学招式，点击招式名称可查来源。 |
 
-上线后可用[伊布 #0133](https://garfieldzhu.github.io/Pokeco/#pokedex/133)查看分支进化，或用[喵喵 #0052](https://garfieldzhu.github.io/Pokeco/#pokedex/52)对比地区品种。
+可以用[伊布 #0133](https://garfieldzhu.github.io/Pokeco/#pokedex/133)查看分支进化，或用[喵喵 #0052](https://garfieldzhu.github.io/Pokeco/#pokedex/52)对比地区品种。
 
 招式习得按版本区分，威力、命中和 PP 来自共用数据快照，图片来自 [PokéAPI Sprites](https://github.com/PokeAPI/sprites)。
+
+
+### 分布与遭遇记录
+
+打开「分布」后可按版本、地区、方式和条件筛选。选择地点可定位，「在大地图查看」会保留物种和版本筛选，大地图遭遇记录可返回同一图鉴。丰缘 124 和 126 号水路有单独的水下分区定位。
+
+线上 PokéAPI 快照收录 117,585 条遭遇，覆盖 847 个物种和 627 个有记录地点。缺少快照资料的版本会标出覆盖缺口。《朱／紫》《碧之假面》《蓝之圆盘》仍需新增遭遇来源。[资料与覆盖说明](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/pokedex-ecology.md)
+
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 跟踪下一次分布更新，包括错峰光环、线路取景和分区标记。[发布状态](Atlas-Coverage#中文)
