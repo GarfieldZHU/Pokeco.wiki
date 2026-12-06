@@ -53,7 +53,7 @@ The `directed-layer-transfers.v1` capability in [PR #49](https://github.com/Garf
 
 ## Map language
 
-Deployments advertising `map-locales.v1` accept `locale: 'zh'`, `'en'`, or `'ja'` at `mountAtlas()` and support `setLocale()`, `getLocale()`, and `localechange`. The SDK and controlled iframe preserve the current view and camera during a switch. Set a global default, a `viewLocales` entry such as `scene/hoenn-route-124-seabed`, and a `layerLocales` entry such as `route:surf`. Layer options take precedence. [Implementation and examples](https://github.com/GarfieldZHU/Pokeco/pull/51)
+The public API 1.7 release advertises `map-locales.v1`. It accepts `locale: 'zh'`, `'en'`, or `'ja'` at `mountAtlas()` and support `setLocale()`, `getLocale()`, and `localechange`. The SDK and controlled iframe preserve the current view and camera during a switch. Set a global default, a `viewLocales` entry such as `scene/hoenn-route-124-seabed`, and a `layerLocales` entry such as `route:surf`. Layer options take precedence. [API reference and examples](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md#map-language)
 
 ## 中文
 
@@ -74,4 +74,4 @@ API 1.4 的 `world-ocean.v1` 支持世界视图里的 `terrain:ocean`。海洋�
 
 ### 地图语言
 
-带 `map-locales.v1` 能力的部署支持 `mountAtlas()` 的 `locale: 'zh'`、`'en'`、`'ja'`，也可通过 SDK 或受控 iframe 调用 `setLocale()`、`getLocale()` 或监听 `localechange`。切换时保留视图与相机。`viewLocales` 可指定 `scene/hoenn-route-124-seabed` 等视图，`layerLocales` 可指定 `route:surf` 等图层。图层语言优先。[实现与示例](https://github.com/GarfieldZHU/Pokeco/pull/51)
+已发布的 API 1.7 提供 `map-locales.v1`，支持 `mountAtlas()` 的 `locale: 'zh'`、`'en'`、`'ja'`，也可通过 SDK 或受控 iframe 调用 `setLocale()`、`getLocale()` 或监听 `localechange`。切换时保留视图与相机。`viewLocales` 可指定 `scene/hoenn-route-124-seabed` 等视图，`layerLocales` 可指定 `route:surf` 等图层。图层语言优先。[API 参考与示例](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/api.md#地图语言)
