@@ -4,6 +4,8 @@
 
 Read `api/v1/manifest.json`, resolve its `assetBase` against the manifest URL, and import the ESM entry from that directory. Pass the same manifest to `createAtlasClient()`. Use the deployment's `capabilities` to see which interfaces are available. The live demo exposes the registered layer and route-planning capabilities.
 
+For a release advertising `atlas-data.v1`, resolve its `data` index within the same asset base. See [Atlas data and analysis](Atlas-Data) for schema and offline SQL.
+
 ## Discover and open a view
 
 ```js
@@ -56,6 +58,8 @@ The `directed-layer-transfers.v1` capability in [PR #49](https://github.com/Garf
 The public API 1.7 release advertises `map-locales.v1`. It accepts `locale: 'zh'`, `'en'`, or `'ja'` at `mountAtlas()` and support `setLocale()`, `getLocale()`, and `localechange`. The SDK and controlled iframe preserve the current view and camera during a switch. Set a global default, a `viewLocales` entry such as `scene/hoenn-route-124-seabed`, and a `layerLocales` entry such as `route:surf`. Layer options take precedence. [API reference and examples](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md#map-language)
 
 ## 中文
+
+部署清单声明 `atlas-data.v1` 时，可以在同一发布根路径加载 `data` 索引。字段、坐标和离线 SQL 见[地图数据与分析](Atlas-Data#中文)。
 
 从当前部署的 `api/v1/manifest.json` 读取 `assetBase`、ESM 入口和 `capabilities`。导入模块与创建客户端时使用同一份清单。上表列出八张版本地图及局部详图示例。用 `listViews({ regionId })` 确认部署实际发布的视图。
 

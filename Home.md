@@ -12,6 +12,7 @@ Pokéco is a fan-made Pokémon atlas and Pokédex. Embed the interactive atlas, 
 | [Integration](https://github.com/GarfieldZHU/Pokeco/wiki/Integration) | Plain iframe, Web SDK, headless search, and standalone Wasm |
 | [Customization](https://github.com/GarfieldZHU/Pokeco/wiki/Customization) | Selected places, camera, points, lines, zones, events, layers, and a controlled iframe |
 | [Atlas coverage and verification](Atlas-Coverage) | Published release, map layers, source coverage, and follow-up issues |
+| [Atlas data and analysis](Atlas-Data) | Edition evidence, coordinate contracts and offline SQL |
 | [API reference](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API) | Edition views, map languages, spatial queries, terrain layers, and the Wasm ABI |
 
 **[Open the atlas](https://garfieldzhu.github.io/Pokeco/#map)** · **[Browse the Pokédex](https://garfieldzhu.github.io/Pokeco/#pokedex)** · [Try the embedded-map example](https://garfieldzhu.github.io/Pokeco/atlas-example.html) · [View the repository](https://github.com/GarfieldZHU/Pokeco)
@@ -28,3 +29,4 @@ Pokéco 是宝可梦同人地图与图鉴。可以嵌入互动地图、在 Web �
 - [API 参考](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API#中文)介绍版本视图、地图语言、空间查询、地形图层与 Wasm ABI。
 
 - [地图覆盖与验收](Atlas-Coverage#中文)记录已发布版本、图层、来源范围及开放事项。
+- [地图数据与分析](Atlas-Data#中文)介绍版本证据、坐标与离线 SQL。
