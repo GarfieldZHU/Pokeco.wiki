@@ -4,7 +4,7 @@ English | [中文](#中文) · [Wiki home](Home)
 
 ## Live release
 
-The live demo serves `579f2c2caf89250850393a32e729a9378eb8dea5` with API 1.10. The Chromium release audit covered all 81 views, 183 directed transfers, 17 continuous details and three town exteriors. It exercised navigation, encounter filters and keyboard access at 1,366, 360 and 320 CSS px. The seam audit is recorded in #67. Fixed geometry, schematic coverage and catalogue-only evidence remain visible separately in the release data. [Demo](https://garfieldzhu.github.io/Pokeco/#map) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47733508397) · [Seam audit](https://github.com/GarfieldZHU/Pokeco/issues/67)
+The live demo serves `56a680aa0c686920fe5e400d707bbb36e7651bc8` with API 1.10. The Chromium release audit covered all 83 views, 189 directed transfers, 17 continuous details and three town exteriors. It exercised navigation, encounter filters and keyboard access at 1,366, 360 and 320 CSS px. The seam audit is recorded in #67. Fixed geometry, schematic coverage and catalogue-only evidence remain visible separately in the release data. [Demo](https://garfieldzhu.github.io/Pokeco/#map) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47838180914) · [Seam audit](https://github.com/GarfieldZHU/Pokeco/issues/67)
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) contains the published distribution-map focus update.
 
@@ -27,7 +27,7 @@ Layer milestone #7 and named otherworld milestone #43 passed release verificatio
 
 ### 线上发布
 
-线上 Demo 已部署 API 1.10，提交为 `579f2c2caf89250850393a32e729a9378eb8dea5`。Chromium 发布检查覆盖 81 个视图、183 条有向转接、17 个连续详图和三处城镇外景，并在 1366、360 和 320 CSS 像素宽度下验证导航、遭遇筛选和键盘操作。边界检查记录见 #67。发布数据标明固定几何、示意覆盖和仅有目录证据的项目。[Demo](https://garfieldzhu.github.io/Pokeco/#map) · [发布清单](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与 Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47733508397) · [边界检查](https://github.com/GarfieldZHU/Pokeco/issues/67)
+线上 Demo 已部署 API 1.10，提交为 `56a680aa0c686920fe5e400d707bbb36e7651bc8`。Chromium 发布检查覆盖 83 个视图、189 条有向转接、17 个连续详图和三处城镇外景，并在 1366、360 和 320 CSS 像素宽度下验证导航、遭遇筛选和键盘操作。边界检查记录见 #67。发布数据标明固定几何、示意覆盖和仅有目录证据的项目。[Demo](https://garfieldzhu.github.io/Pokeco/#map) · [发布清单](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与 Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47838180914) · [边界检查](https://github.com/GarfieldZHU/Pokeco/issues/67)
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 的分布图聚焦改动已发布。
 

@@ -29,6 +29,8 @@ The published PokéAPI snapshot contains 117,585 source encounter rows for 847 s
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) published staggered ripples, route framing, and mapped-subarea symbols. Of the 627 recorded locations, 442 have map placements and 185 await placement. The world map now offers Chinese, English and Japanese. All 66 encounter methods and 53 version labels have Chinese and Japanese entries in addition to English. The release adds bilingual labels for 249 conditions and 172 numbered floors. The locale coverage report records remaining fallback labels. [Release status](Atlas-Coverage) · [Translation coverage #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
+The selected edition and variety stay active when you go from Distribution to the map, return to the Pokédex, and open Moves. Use the edition comparison to inspect wild, special acquisition and missing records. Alolan Meowth in Ultra Sun and Let’s Go, Eevee! is a published test case. [Edition research](https://github.com/GarfieldZHU/Pokeco/pull/88)
+
 ## 中文
 
 [English](#species-profiles) | 中文 · [Wiki 首页](https://github.com/GarfieldZHU/Pokeco/wiki#中文)
@@ -58,3 +60,5 @@ The published PokéAPI snapshot contains 117,585 source encounter rows for 847 s
 线上 PokéAPI 快照收录 117,585 条遭遇，覆盖 847 个物种和 627 个有记录地点。缺少快照资料的版本会标出覆盖缺口。《朱／紫》《碧之假面》《蓝之圆盘》仍需新增遭遇来源。[资料与覆盖说明](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/pokedex-ecology.md)
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 已发布错峰光环、线路取景和分区标记。627 个已有记录的地点中，442 个有落点，185 个待定位。世界地图可切换简体中文、英语和日语。全部 66 个遭遇方式和 53 个版本标签均提供中英日三语。本次新增 249 个条件和 172 个编号楼层的中日文标签。其余回退到英文的项目记录在语言覆盖报告中。[发布状态](Atlas-Coverage#中文) · [翻译覆盖 #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
+
+从分布切到地图，再回到图鉴并打开招式页时，所选版本和形态会保留。并排对照显示野外与固定遭遇、特殊取得方式及资料缺口。线上已用《究极之日》和《Let’s Go！伊布》的阿罗拉喵喵复验。[版本研究](https://github.com/GarfieldZHU/Pokeco/pull/88)
