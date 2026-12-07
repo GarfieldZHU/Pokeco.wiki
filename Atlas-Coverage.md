@@ -4,13 +4,13 @@ English | [中文](#中文) · [Wiki home](Home)
 
 ## Live release
 
-The live demo serves `07aa8d927b4239f1557158152149945a8faecacf` with API 1.10. It includes continuous detail, the town exterior pilot and the versioned data index. Browser verification covered the Hoenn dive and return, the first Coulant distortion and return, and the Pokédex distribution link to Kanto Route 1 and back. [Demo](https://garfieldzhu.github.io/Pokeco/#map) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47636798137)
+The live demo serves `579f2c2caf89250850393a32e729a9378eb8dea5` with API 1.10. The Chromium release audit covered all 81 views, 183 directed transfers, 17 continuous details and three town exteriors. It exercised navigation, encounter filters and keyboard access at 1,366, 360 and 320 CSS px. The seam audit is recorded in #67. Fixed geometry, schematic coverage and catalogue-only evidence remain visible separately in the release data. [Demo](https://garfieldzhu.github.io/Pokeco/#map) · [Release record](https://garfieldzhu.github.io/Pokeco/release.json) · [CI and Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47733508397) · [Seam audit](https://github.com/GarfieldZHU/Pokeco/issues/67)
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) contains the published distribution-map focus update.
 
 [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) adds 28 original scenes, including the six Platinum Underground entry sectors, version-specific Reverse Alola, and detached maps for Orre, Hisui, Kitakami, the Terarium and Legends: Z-A Lumiose. It also reports all 53 encounter-version IDs and raises mapped encounter locations to 439. Desktop and 360 px verification passed on the candidate. [PR CI](https://github.com/GarfieldZHU/Pokeco/actions/runs/47528771647)
 
-[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) publishes three map languages and SDK locale options. The current manifest advertises `map-locales.v1`. The nine world regions, 831 mapped features and 68 views have three-language names. [Map language API](Map-API#map-language) · [Encounter localization gaps](https://github.com/GarfieldZHU/Pokeco/issues/50)
+[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) publishes three map languages and SDK locale options. The current manifest advertises `map-locales.v1`. The world atlas uses Chinese, English and Japanese across its nine regions. [Map language API](Map-API#map-language) · [Encounter localization gaps](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
 Layer milestone #7 and named otherworld milestone #43 passed release verification. Follow-up scope is tracked in [#62](https://github.com/GarfieldZHU/Pokeco/issues/62) and [#59](https://github.com/GarfieldZHU/Pokeco/issues/59).
 
@@ -27,13 +27,13 @@ Layer milestone #7 and named otherworld milestone #43 passed release verificatio
 
 ### 线上发布
 
-线上 Demo 已部署 API 1.10，提交为 `07aa8d927b4239f1557158152149945a8faecacf`，包含连续详图、城镇外景试点和版本化数据索引。已在浏览器验证丰缘潜水往返、库流水路首次扭曲往返、以及喷火龙分布到关都 1 号道路再返回图鉴。[Demo](https://garfieldzhu.github.io/Pokeco/#map) · [发布清单](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与 Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47636798137)
+线上 Demo 已部署 API 1.10，提交为 `579f2c2caf89250850393a32e729a9378eb8dea5`。Chromium 发布检查覆盖 81 个视图、183 条有向转接、17 个连续详图和三处城镇外景，并在 1366、360 和 320 CSS 像素宽度下验证导航、遭遇筛选和键盘操作。边界检查记录见 #67。发布数据标明固定几何、示意覆盖和仅有目录证据的项目。[Demo](https://garfieldzhu.github.io/Pokeco/#map) · [发布清单](https://garfieldzhu.github.io/Pokeco/release.json) · [CI 与 Pages](https://github.com/GarfieldZHU/Pokeco/actions/runs/47733508397) · [边界检查](https://github.com/GarfieldZHU/Pokeco/issues/67)
 
 [PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 的分布图聚焦改动已发布。
 
 [PR #49](https://github.com/GarfieldZHU/Pokeco/pull/49) 新增 28 张原创场景，包括白金六个地下入口区、分版本的反转世界，以及欧雷、洗翠、北上乡、生态巨蛋和《传说 Z-A》密阿雷独立地图。报告覆盖 53 个版本 ID，已定位的遭遇地点增至 439 处。候选已通过桌面与 360 px 浏览器验收。[PR CI](https://github.com/GarfieldZHU/Pokeco/actions/runs/47528771647)
 
-[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) 已发布三种地图语言和 SDK 语言配置，线上清单提供 `map-locales.v1`。九区、831 个已绘要素和 68 个视图都有三语名称。[地图语言 API](Map-API#地图语言) · [生态数据翻译进度](https://github.com/GarfieldZHU/Pokeco/issues/50)
+[PR #51](https://github.com/GarfieldZHU/Pokeco/pull/51) 已发布三种地图语言和 SDK 语言配置，线上清单提供 `map-locales.v1`。九个地区的世界地图支持简体中文、英语和日语。[地图语言 API](Map-API#地图语言) · [生态数据翻译进度](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
 基础分层 #7 和具名异空间 #43 已通过发布核验。剩余深层场景和动态传送分别见 [#62](https://github.com/GarfieldZHU/Pokeco/issues/62)、[#59](https://github.com/GarfieldZHU/Pokeco/issues/59)。
 

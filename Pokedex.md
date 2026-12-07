@@ -27,7 +27,7 @@ Open **Distribution** to filter by game, region, method, and condition. Select a
 
 The published PokéAPI snapshot contains 117,585 source encounter rows for 847 species across 627 recorded locations. A version with missing snapshot rows shows a coverage gap. Scarlet / Violet, The Teal Mask and The Indigo Disk still need an encounter source. [Source and coverage guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/pokedex-ecology.md)
 
-[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) published staggered ripples, route framing, and mapped-subarea symbols. Of the 627 recorded locations, 439 have map placements and 188 await placement. The world map now offers Chinese, English and Japanese. Some encounter metadata uses English fallback. [Release status](Atlas-Coverage) · [Translation coverage #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) published staggered ripples, route framing, and mapped-subarea symbols. Of the 627 recorded locations, 442 have map placements and 185 await placement. The world map now offers Chinese, English and Japanese. All 66 encounter methods and 53 version labels have Chinese and Japanese entries in addition to English. The release adds bilingual labels for 249 conditions and 172 numbered floors. The locale coverage report records remaining fallback labels. [Release status](Atlas-Coverage) · [Translation coverage #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
 
 ## 中文
 
@@ -57,4 +57,4 @@ The published PokéAPI snapshot contains 117,585 source encounter rows for 847 s
 
 线上 PokéAPI 快照收录 117,585 条遭遇，覆盖 847 个物种和 627 个有记录地点。缺少快照资料的版本会标出覆盖缺口。《朱／紫》《碧之假面》《蓝之圆盘》仍需新增遭遇来源。[资料与覆盖说明](https://github.com/GarfieldZHU/Pokeco/blob/master/zh_CN/docs/pokedex-ecology.md)
 
-[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 已发布错峰光环、线路取景和分区标记。627 个已有记录的地点中，439 个有落点，188 个待定位。世界地图可切换简体中文、英语和日语。部分遭遇元数据会显示英文。[发布状态](Atlas-Coverage#中文) · [翻译覆盖 #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
+[PR #48](https://github.com/GarfieldZHU/Pokeco/pull/48) 已发布错峰光环、线路取景和分区标记。627 个已有记录的地点中，442 个有落点，185 个待定位。世界地图可切换简体中文、英语和日语。全部 66 个遭遇方式和 53 个版本标签均提供中英日三语。本次新增 249 个条件和 172 个编号楼层的中日文标签。其余回退到英文的项目记录在语言覆盖报告中。[发布状态](Atlas-Coverage#中文) · [翻译覆盖 #50](https://github.com/GarfieldZHU/Pokeco/issues/50)
