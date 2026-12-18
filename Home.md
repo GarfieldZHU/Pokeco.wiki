@@ -13,6 +13,7 @@ Pokéco is a fan-made Pokémon atlas and Pokédex. Embed the interactive atlas, 
 | [Customization](https://github.com/GarfieldZHU/Pokeco/wiki/Customization) | Selected places, camera, points, lines, zones, events, layers, and a controlled iframe |
 | [Atlas coverage and verification](Atlas-Coverage) | Published release, map layers, source coverage, and follow-up issues |
 | [Atlas data and analysis](Atlas-Data) | Edition evidence, coordinate contracts and offline SQL |
+| [Vector map editor](https://github.com/GarfieldZHU/Pokeco/wiki/Vector-Map-Editor) | Rust Wasm vector editor, incremental overrides, shortcuts, and maintainer merge workflow |
 | [API reference](https://github.com/GarfieldZHU/Pokeco/wiki/Map-API) | Edition views, map languages, spatial queries, terrain layers, and the Wasm ABI |
 
 **[Open the atlas](https://garfieldzhu.github.io/Pokeco/#map)** · **[Browse the Pokédex](https://garfieldzhu.github.io/Pokeco/#pokedex)** · [Try the embedded-map example](https://garfieldzhu.github.io/Pokeco/atlas-example.html) · [View the repository](https://github.com/GarfieldZHU/Pokeco)
@@ -30,3 +31,4 @@ Pokéco 是宝可梦同人地图与图鉴。可以嵌入互动地图、在 Web �
 
 - [地图覆盖与验收](Atlas-Coverage#中文)记录已发布版本、图层、来源范围及开放事项。
 - [地图数据与分析](Atlas-Data#中文)介绍版本证据、坐标与离线 SQL。
+- [矢量地图编辑器](https://github.com/GarfieldZHU/Pokeco/wiki/Vector-Map-Editor#中文)介绍 Rust Wasm 编辑器、快捷命令、红警式碰撞检测、增量覆盖预览与源码合入流程。
