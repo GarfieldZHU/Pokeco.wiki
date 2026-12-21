@@ -57,6 +57,11 @@ The `directed-layer-transfers.v1` capability in [PR #49](https://github.com/Garf
 
 The public API 1.7 release advertises `map-locales.v1`. It accepts `locale: 'zh'`, `'en'`, or `'ja'` at `mountAtlas()` and support `setLocale()`, `getLocale()`, and `localechange`. The SDK and controlled iframe preserve the current view and camera during a switch. Set a global default, a `viewLocales` entry such as `scene/hoenn-route-124-seabed`, and a `layerLocales` entry such as `route:surf`. Layer options take precedence. [API reference and examples](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/api.md#map-language)
 
+## Town buildings & regional terrain textures
+
+- **`building-controls.v1` & `town-buildings.v1`**: Hosts and controlled iframes can focus surveyed towns (`focusTownExterior()`), toggle building categories (`listBuildingCategories()`, `setBuildingCategoryVisibility()`, including `cave-entrance`), list footprints (`listBuildings(sheetId)`), apply instance-scoped runtime edits (`updateBuildings()`), and listen for `buildingchange`. [Building controls guide](https://github.com/GarfieldZHU/Pokeco/blob/master/docs/building-controls.md)
+- **Baked regional terrain pyramids**: Both `hgss` (Johto–Kanto, L1–L8 + close-up) and `emerald` (Hoenn, L1–L8) publish baked WebP terrain textures controllable via the `terrain:textures` layer.
+
 ## 中文
 
 部署清单声明 `atlas-data.v1` 时，可以在同一发布根路径加载 `data` 索引。字段、坐标和离线 SQL 见[地图数据与分析](Atlas-Data#中文)。
